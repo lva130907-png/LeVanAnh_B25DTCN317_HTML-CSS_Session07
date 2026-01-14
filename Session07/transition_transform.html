@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .button {
+            height: 40px;
+            padding: 0 16px;
+            background-color: blue;
+            transition: all 2s linear;
+        }
+
+        .button:hover{
+            background-color: red;
+            color: white;
+
+        }
+        .tranform{
+            margin-top: 10px;
+            height: 100px;
+            width: 100px;
+            background-color: red;
+            transition: all 1s linear;
+        }
+        .tranform:hover{
+            /* Phóng to thu nhỏ ảnh */
+            /* transform: scale(0.5); */
+
+            /* Quay 360 độ */
+            /* transform: rotate(360deg); */
+
+            /* Nghiêng ảnh */
+            /* transform: skew(20deg); */
+
+            /* di chuyển  */
+            transform: translate(100px, -10px);
+        }
+    </style>
+</head>
+<body>
+    <button class="button">Button</button>
+
+    <div class="tranform">Transform</div>
+    
+</body>
+</html>
